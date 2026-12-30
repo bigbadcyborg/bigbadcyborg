@@ -2,10 +2,6 @@
 
 # Russell Sullivan
 
-**Computer Science Graduate | CTO | Software Developer | Cybersecurity & AI Systems**
-
-Texas State University | B.S. in Computer Science | Minor in Philosophy | Class of 2026
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Russell%20Sullivan-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/russell-sullivan/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-russellsullivan.com-0A66C2?style=for-the-badge\&logo=google-chrome\&logoColor=white)](https://russellsullivan.com)
 
